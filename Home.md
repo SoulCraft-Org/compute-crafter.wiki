@@ -1,6 +1,6 @@
 # 🔌 Compute Crafter wiki
 
-Wire open-weight models into the OpenCode desktop app first, and Claude Code second.
+Wire open-weight models into the OpenCode Desktop App first, and the Claude Desktop App (Code and Cowork) second.
 
 | Door | Where |
 | --- | --- |
